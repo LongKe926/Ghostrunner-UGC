@@ -23,7 +23,8 @@ UGC 全称 “User-Generated Content” ，即 “用户生成内容” ，指�
 1. 下方内容浏览器左侧的 Blueprint 分类下的第一个资产为玩家出生点，千万别忘记放了
 2. 关于 Boss ，必须要放 Boss 触发器，在 Blueprint 分类下的最后一个资产
 3. 按住 Alt 再对场景中的物体进行操作，可以直接复制一份！
-4. 按 C 快速删除物体！
-5. 按 B 水平翻转物体！
+4. 按 R 切换变换类型！
+5. 按 C 快速删除物体！
+6. 按 B 水平翻转物体！
 
 编辑器项目文件路径 `%USERPROFILE%\AppData\Local\GhostrunnerUGC\Saved\SaveGames\`
