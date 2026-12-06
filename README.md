@@ -31,3 +31,5 @@ UGC stands for **user-generated content**. Ghostrunner UGC gives players the too
 - Hold **Alt** while manipulating an object in the scene to duplicate it.
 - Press **C** to delete the selected object.
 - Press **B** to flip the selected object horizontally.
+
+Editor project file path `%USERPROFILE%\AppData\Local\GhostrunnerUGC\Saved\SaveGames\`
