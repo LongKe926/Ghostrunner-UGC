@@ -29,7 +29,7 @@ UGC stands for **user-generated content**. Ghostrunner UGC gives players the too
 - Place a player spawn point in every level. It is the first asset in the **Blueprint** category of the content browser at the bottom of the editor.
 - Place a boss trigger for each boss fight. It is the last asset in the **Blueprint** category.
 - Hold **Alt** while manipulating an object in the scene to duplicate it.
-- Press **R** to swtich transformat type.
+- Press **R** to swtich the transformat type.
 - Press **C** to delete the selected object.
 - Press **B** to flip the selected object horizontally.
 
