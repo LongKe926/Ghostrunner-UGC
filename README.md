@@ -11,7 +11,7 @@ UGC stands for **user-generated content**. Ghostrunner UGC gives players the too
 ### Install the mod
 
 1. Download and extract `GhostrunnerUGC_v1.0.zip`.
-2. Follow the instructions in `中文.txt` to choose the mod version that matches your copy of the game.
+2. Follow the instructions in `English.txt` to choose the mod version that matches your copy of the game.
 3. Copy that version's `Ghostrunner` folder into the game's installation folder.
 
 [Installation video](Img/UGC_v1.0安装视频.mp4)
