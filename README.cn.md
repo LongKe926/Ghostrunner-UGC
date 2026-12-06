@@ -25,3 +25,5 @@ UGC 全称 “User-Generated Content” ，即 “用户生成内容” ，指�
 3. 按住 Alt 再对场景中的物体进行操作，可以直接复制一份！
 4. 按 C 快速删除物体！
 5. 按 B 水平翻转物体！
+
+编辑器项目文件路径 `%USERPROFILE%\AppData\Local\GhostrunnerUGC\Saved\SaveGames\`
