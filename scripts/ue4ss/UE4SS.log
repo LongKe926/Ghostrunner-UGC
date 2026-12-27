@@ -1,0 +1,328 @@
+[2026-12-27 11:20:59.4922325] Console created
+[2026-12-27 11:20:59.4987127] UE4SS - v4.0.0 - Git SHA #30afe5ff
+[2026-12-27 11:20:59.4987471] Timezone: Asia/Shanghai
+[2026-12-27 11:20:59.4987594] UE4SS Build Configuration: Game__Shipping__Win64 (MSVC)
+[2026-12-27 11:20:59.5001660] Setting up mods...
+[2026-12-27 11:20:59.5002142] Loading mods from: C:\LongKe\Software\Steam\steamapps\common\Ghostrunner\Ghostrunner\Binaries\Win64\ue4ss\Mods
+[2026-12-27 11:20:59.5005204] Starting mods (from mods.txt (C:\LongKe\Software\Steam\steamapps\common\Ghostrunner\Ghostrunner\Binaries\Win64\ue4ss\Mods\mods.txt) load order)...
+[2026-12-27 11:20:59.5006311] Starting mods (from enabled.txt (C:\LongKe\Software\Steam\steamapps\common\Ghostrunner\Ghostrunner\Binaries\Win64\ue4ss\Mods), no defined load order)...
+[2026-12-27 11:20:59.5007177] No specific game configuration found, using default configuration file
+[2026-12-27 11:20:59.5007310] Config: C:\LongKe\Software\Steam\steamapps\common\Ghostrunner\Ghostrunner\Binaries\Win64\ue4ss\UE4SS-settings.ini
+
+[2026-12-27 11:20:59.5007416] root directory: C:\LongKe\Software\Steam\steamapps\common\Ghostrunner\Ghostrunner\Binaries\Win64\ue4ss
+[2026-12-27 11:20:59.5007523] working directory: C:\LongKe\Software\Steam\steamapps\common\Ghostrunner\Ghostrunner\Binaries\Win64\ue4ss
+[2026-12-27 11:20:59.5007623] game executable directory: C:\LongKe\Software\Steam\steamapps\common\Ghostrunner\Ghostrunner\Binaries\Win64
+[2026-12-27 11:20:59.5007896] game executable: C:\LongKe\Software\Steam\steamapps\common\Ghostrunner\Ghostrunner\Binaries\Win64\Ghostrunner-Win64-Shipping.exe (75636376 bytes)
+
+
+[2026-12-27 11:20:59.5007998] mods directories: 
+[2026-12-27 11:20:59.5008099] [0] C:\LongKe\Software\Steam\steamapps\common\Ghostrunner\Ghostrunner\Binaries\Win64\ue4ss\Mods
+[2026-12-27 11:20:59.5008197] 
+[2026-12-27 11:20:59.5008295] log directory: C:\LongKe\Software\Steam\steamapps\common\Ghostrunner\Ghostrunner\Binaries\Win64\ue4ss
+[2026-12-27 11:20:59.5008395] object dumper directory: C:\LongKe\Software\Steam\steamapps\common\Ghostrunner\Ghostrunner\Binaries\Win64\ue4ss
+
+
+[2026-12-27 11:20:59.5027637] PS Scan attempt 1 (Phase 2)
+[2026-12-27 11:20:59.5028039] [PS] Reading image
+[2026-12-27 11:20:59.5028594] [PS] Starting scan
+[2026-12-27 11:20:59.6997550] [PS] Scan finished in 196.8671ms
+[2026-12-27 11:20:59.6998007] [PS] Found EngineVersion: 4.25
+[2026-12-27 11:20:59.6998138] [PS] Found BuildConfiguration: Shipping
+[2026-12-27 11:20:59.6998315] [PS] Found Stats: Off
+[2026-12-27 11:20:59.6998445] [PS] Failed to find GUObjectArray: GUObjectArray: expected at least one value
+[2026-12-27 11:20:59.6998553] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectArray.lua'
+[2026-12-27 11:20:59.6998670] [PS] Failed to find GMalloc: GMalloc: GMallocString: expected at least one value
+[2026-12-27 11:20:59.6998771] [PS] You can supply your own AOB in 'UE4SS_Signatures/GMalloc.lua'
+[2026-12-27 11:20:59.6998874] [PS] Failed to find FName::ToString: FNameToString: expected at least one value
+[2026-12-27 11:20:59.6998976] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_ToString.lua'
+[2026-12-27 11:20:59.6999079] [PS] Failed to find FName::FName(wchar_t*): FNameCtorWchar: expected at least one value
+[2026-12-27 11:20:59.6999195] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_Constructor.lua'
+[2026-12-27 11:20:59.6999315] [PS] Failed to find StaticConstructObject_Internal: StaticConstructObjectInternal: expected at least one value
+[2026-12-27 11:20:59.6999443] [PS] You can supply your own AOB in 'UE4SS_Signatures/StaticConstructObject.lua'
+[2026-12-27 11:20:59.6999551] [PS] Failed to find FUObjectHashTables::Get(): FUObjectHashTablesGet: expected at least one value
+[2026-12-27 11:20:59.6999651] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectHashTables.lua'
+[2026-12-27 11:20:59.6999763] [PS] Failed to find GNatives: GNatives: expected at least one value
+[2026-12-27 11:20:59.6999863] [PS] You can supply your own AOB in 'UE4SS_Signatures/GNatives.lua'
+[2026-12-27 11:20:59.6999966] [PS] Failed to find ConsoleManagerSingleton: ConsoleManagerSingleton: expected at least one value
+[2026-12-27 11:20:59.7000464] [PS] You can supply your own AOB in 'UE4SS_Signatures/ConsoleManager.lua'
+[2026-12-27 11:20:59.7000595] [PS] Failed to find GameEngineTick: UGameEngineTick: expected at least one value
+[2026-12-27 11:20:59.7000695] [PS] You can supply your own AOB in 'UE4SS_Signatures/GameEngineTick.lua'
+[2026-12-27 11:20:59.7000802] [PS] Scan failed
+
+[2026-12-27 11:20:59.7000942] PS Scan attempt 2 (Phase 2)
+[2026-12-27 11:20:59.7001049] [PS] Reading image
+[2026-12-27 11:20:59.7001239] [PS] Starting scan
+[2026-12-27 11:20:59.8487253] [PS] Scan finished in 148.5695ms
+[2026-12-27 11:20:59.8487904] [PS] Found EngineVersion: 4.25
+[2026-12-27 11:20:59.8488135] [PS] Found BuildConfiguration: Shipping
+[2026-12-27 11:20:59.8488302] [PS] Found Stats: Off
+[2026-12-27 11:20:59.8488465] [PS] Failed to find GUObjectArray: GUObjectArray: expected at least one value
+[2026-12-27 11:20:59.8488612] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectArray.lua'
+[2026-12-27 11:20:59.8488774] [PS] Failed to find GMalloc: GMalloc: GMallocString: expected at least one value
+[2026-12-27 11:20:59.8488921] [PS] You can supply your own AOB in 'UE4SS_Signatures/GMalloc.lua'
+[2026-12-27 11:20:59.8489069] [PS] Failed to find FName::ToString: FNameToString: expected at least one value
+[2026-12-27 11:20:59.8489210] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_ToString.lua'
+[2026-12-27 11:20:59.8489354] [PS] Failed to find FName::FName(wchar_t*): FNameCtorWchar: expected at least one value
+[2026-12-27 11:20:59.8489491] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_Constructor.lua'
+[2026-12-27 11:20:59.8489636] [PS] Failed to find StaticConstructObject_Internal: StaticConstructObjectInternal: expected at least one value
+[2026-12-27 11:20:59.8489776] [PS] You can supply your own AOB in 'UE4SS_Signatures/StaticConstructObject.lua'
+[2026-12-27 11:20:59.8489923] [PS] Failed to find FUObjectHashTables::Get(): FUObjectHashTablesGet: expected at least one value
+[2026-12-27 11:20:59.8490059] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectHashTables.lua'
+[2026-12-27 11:20:59.8490204] [PS] Failed to find GNatives: GNatives: expected at least one value
+[2026-12-27 11:20:59.8490343] [PS] You can supply your own AOB in 'UE4SS_Signatures/GNatives.lua'
+[2026-12-27 11:20:59.8490493] [PS] Failed to find ConsoleManagerSingleton: ConsoleManagerSingleton: expected at least one value
+[2026-12-27 11:20:59.8490635] [PS] You can supply your own AOB in 'UE4SS_Signatures/ConsoleManager.lua'
+[2026-12-27 11:20:59.8490780] [PS] Failed to find GameEngineTick: UGameEngineTick: expected at least one value
+[2026-12-27 11:20:59.8490922] [PS] You can supply your own AOB in 'UE4SS_Signatures/GameEngineTick.lua'
+[2026-12-27 11:20:59.8491080] [PS] Scan failed
+
+[2026-12-27 11:20:59.8491245] PS Scan attempt 3 (Phase 2)
+[2026-12-27 11:20:59.8491386] [PS] Reading image
+[2026-12-27 11:20:59.8491650] [PS] Starting scan
+[2026-12-27 11:20:59.9940773] [PS] Scan finished in 144.8771ms
+[2026-12-27 11:20:59.9941383] [PS] Found EngineVersion: 4.25
+[2026-12-27 11:20:59.9941588] [PS] Found BuildConfiguration: Shipping
+[2026-12-27 11:20:59.9941750] [PS] Found Stats: Off
+[2026-12-27 11:20:59.9941951] [PS] Failed to find GUObjectArray: GUObjectArray: expected at least one value
+[2026-12-27 11:20:59.9942088] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectArray.lua'
+[2026-12-27 11:20:59.9942240] [PS] Failed to find GMalloc: GMalloc: GMallocString: expected at least one value
+[2026-12-27 11:20:59.9942391] [PS] You can supply your own AOB in 'UE4SS_Signatures/GMalloc.lua'
+[2026-12-27 11:20:59.9942546] [PS] Failed to find FName::ToString: FNameToString: expected at least one value
+[2026-12-27 11:20:59.9942704] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_ToString.lua'
+[2026-12-27 11:20:59.9942864] [PS] Failed to find FName::FName(wchar_t*): FNameCtorWchar: expected at least one value
+[2026-12-27 11:20:59.9943019] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_Constructor.lua'
+[2026-12-27 11:20:59.9943226] [PS] Failed to find StaticConstructObject_Internal: StaticConstructObjectInternal: expected at least one value
+[2026-12-27 11:20:59.9943522] [PS] You can supply your own AOB in 'UE4SS_Signatures/StaticConstructObject.lua'
+[2026-12-27 11:20:59.9944029] [PS] Failed to find FUObjectHashTables::Get(): FUObjectHashTablesGet: expected at least one value
+[2026-12-27 11:20:59.9944211] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectHashTables.lua'
+[2026-12-27 11:20:59.9944367] [PS] Failed to find GNatives: GNatives: expected at least one value
+[2026-12-27 11:20:59.9944512] [PS] You can supply your own AOB in 'UE4SS_Signatures/GNatives.lua'
+[2026-12-27 11:20:59.9944661] [PS] Failed to find ConsoleManagerSingleton: ConsoleManagerSingleton: expected at least one value
+[2026-12-27 11:20:59.9944805] [PS] You can supply your own AOB in 'UE4SS_Signatures/ConsoleManager.lua'
+[2026-12-27 11:20:59.9944952] [PS] Failed to find GameEngineTick: UGameEngineTick: expected at least one value
+[2026-12-27 11:20:59.9945094] [PS] You can supply your own AOB in 'UE4SS_Signatures/GameEngineTick.lua'
+[2026-12-27 11:20:59.9945243] [PS] Scan failed
+
+[2026-12-27 11:20:59.9945413] PS Scan attempt 4 (Phase 2)
+[2026-12-27 11:20:59.9945553] [PS] Reading image
+[2026-12-27 11:20:59.9945816] [PS] Starting scan
+[2026-12-27 11:21:00.1430844] [PS] Scan finished in 148.4699ms
+[2026-12-27 11:21:00.1431435] [PS] Found EngineVersion: 4.25
+[2026-12-27 11:21:00.1431633] [PS] Found BuildConfiguration: Shipping
+[2026-12-27 11:21:00.1431788] [PS] Found Stats: Off
+[2026-12-27 11:21:00.1432258] [PS] Failed to find GUObjectArray: GUObjectArray: expected at least one value
+[2026-12-27 11:21:00.1432488] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectArray.lua'
+[2026-12-27 11:21:00.1432639] [PS] Failed to find GMalloc: GMalloc: GMallocString: expected at least one value
+[2026-12-27 11:21:00.1432772] [PS] You can supply your own AOB in 'UE4SS_Signatures/GMalloc.lua'
+[2026-12-27 11:21:00.1432926] [PS] Failed to find FName::ToString: FNameToString: expected at least one value
+[2026-12-27 11:21:00.1433067] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_ToString.lua'
+[2026-12-27 11:21:00.1433213] [PS] Failed to find FName::FName(wchar_t*): FNameCtorWchar: expected at least one value
+[2026-12-27 11:21:00.1433353] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_Constructor.lua'
+[2026-12-27 11:21:00.1433503] [PS] Failed to find StaticConstructObject_Internal: StaticConstructObjectInternal: expected at least one value
+[2026-12-27 11:21:00.1433644] [PS] You can supply your own AOB in 'UE4SS_Signatures/StaticConstructObject.lua'
+[2026-12-27 11:21:00.1433786] [PS] Failed to find FUObjectHashTables::Get(): FUObjectHashTablesGet: expected at least one value
+[2026-12-27 11:21:00.1433923] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectHashTables.lua'
+[2026-12-27 11:21:00.1434079] [PS] Failed to find GNatives: GNatives: expected at least one value
+[2026-12-27 11:21:00.1434230] [PS] You can supply your own AOB in 'UE4SS_Signatures/GNatives.lua'
+[2026-12-27 11:21:00.1434380] [PS] Failed to find ConsoleManagerSingleton: ConsoleManagerSingleton: expected at least one value
+[2026-12-27 11:21:00.1434510] [PS] You can supply your own AOB in 'UE4SS_Signatures/ConsoleManager.lua'
+[2026-12-27 11:21:00.1434658] [PS] Failed to find GameEngineTick: UGameEngineTick: expected at least one value
+[2026-12-27 11:21:00.1434792] [PS] You can supply your own AOB in 'UE4SS_Signatures/GameEngineTick.lua'
+[2026-12-27 11:21:00.1434966] [PS] Scan failed
+
+[2026-12-27 11:21:00.1435131] PS Scan attempt 5 (Phase 2)
+[2026-12-27 11:21:00.1435260] [PS] Reading image
+[2026-12-27 11:21:00.1435477] [PS] Starting scan
+[2026-12-27 11:21:00.2758708] [PS] Scan finished in 132.2937ms
+[2026-12-27 11:21:00.2759289] [PS] Found EngineVersion: 4.25
+[2026-12-27 11:21:00.2759445] [PS] Found BuildConfiguration: Shipping
+[2026-12-27 11:21:00.2759579] [PS] Found Stats: Off
+[2026-12-27 11:21:00.2759716] [PS] Failed to find GUObjectArray: GUObjectArray: expected at least one value
+[2026-12-27 11:21:00.2759901] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectArray.lua'
+[2026-12-27 11:21:00.2760076] [PS] Failed to find GMalloc: GMalloc: GMallocString: expected at least one value
+[2026-12-27 11:21:00.2760205] [PS] You can supply your own AOB in 'UE4SS_Signatures/GMalloc.lua'
+[2026-12-27 11:21:00.2760339] [PS] Failed to find FName::ToString: FNameToString: expected at least one value
+[2026-12-27 11:21:00.2760466] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_ToString.lua'
+[2026-12-27 11:21:00.2760597] [PS] Failed to find FName::FName(wchar_t*): FNameCtorWchar: expected at least one value
+[2026-12-27 11:21:00.2760729] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_Constructor.lua'
+[2026-12-27 11:21:00.2760862] [PS] Failed to find StaticConstructObject_Internal: StaticConstructObjectInternal: expected at least one value
+[2026-12-27 11:21:00.2760990] [PS] You can supply your own AOB in 'UE4SS_Signatures/StaticConstructObject.lua'
+[2026-12-27 11:21:00.2761120] [PS] Failed to find FUObjectHashTables::Get(): FUObjectHashTablesGet: expected at least one value
+[2026-12-27 11:21:00.2761247] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectHashTables.lua'
+[2026-12-27 11:21:00.2761375] [PS] Failed to find GNatives: GNatives: expected at least one value
+[2026-12-27 11:21:00.2761502] [PS] You can supply your own AOB in 'UE4SS_Signatures/GNatives.lua'
+[2026-12-27 11:21:00.2761630] [PS] Failed to find ConsoleManagerSingleton: ConsoleManagerSingleton: expected at least one value
+[2026-12-27 11:21:00.2761776] [PS] You can supply your own AOB in 'UE4SS_Signatures/ConsoleManager.lua'
+[2026-12-27 11:21:00.2761905] [PS] Failed to find GameEngineTick: UGameEngineTick: expected at least one value
+[2026-12-27 11:21:00.2762029] [PS] You can supply your own AOB in 'UE4SS_Signatures/GameEngineTick.lua'
+[2026-12-27 11:21:00.2762161] [PS] Scan failed
+
+[2026-12-27 11:21:00.2762296] PS Scan attempt 6 (Phase 2)
+[2026-12-27 11:21:00.2762423] [PS] Reading image
+[2026-12-27 11:21:00.2762659] [PS] Starting scan
+[2026-12-27 11:21:00.3976415] [PS] Scan finished in 121.3482ms
+[2026-12-27 11:21:00.3976907] [PS] Found EngineVersion: 4.25
+[2026-12-27 11:21:00.3977039] [PS] Found BuildConfiguration: Shipping
+[2026-12-27 11:21:00.3977172] [PS] Found Stats: Off
+[2026-12-27 11:21:00.3977310] [PS] Failed to find GUObjectArray: GUObjectArray: expected at least one value
+[2026-12-27 11:21:00.3977418] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectArray.lua'
+[2026-12-27 11:21:00.3977527] [PS] Failed to find GMalloc: GMalloc: GMallocString: expected at least one value
+[2026-12-27 11:21:00.3977627] [PS] You can supply your own AOB in 'UE4SS_Signatures/GMalloc.lua'
+[2026-12-27 11:21:00.3977748] [PS] Failed to find FName::ToString: FNameToString: expected at least one value
+[2026-12-27 11:21:00.3977902] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_ToString.lua'
+[2026-12-27 11:21:00.3978029] [PS] Failed to find FName::FName(wchar_t*): FNameCtorWchar: expected at least one value
+[2026-12-27 11:21:00.3978146] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_Constructor.lua'
+[2026-12-27 11:21:00.3978260] [PS] Failed to find StaticConstructObject_Internal: StaticConstructObjectInternal: expected at least one value
+[2026-12-27 11:21:00.3978362] [PS] You can supply your own AOB in 'UE4SS_Signatures/StaticConstructObject.lua'
+[2026-12-27 11:21:00.3978468] [PS] Failed to find FUObjectHashTables::Get(): FUObjectHashTablesGet: expected at least one value
+[2026-12-27 11:21:00.3978572] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectHashTables.lua'
+[2026-12-27 11:21:00.3978674] [PS] Failed to find GNatives: GNatives: expected at least one value
+[2026-12-27 11:21:00.3978774] [PS] You can supply your own AOB in 'UE4SS_Signatures/GNatives.lua'
+[2026-12-27 11:21:00.3978877] [PS] Failed to find ConsoleManagerSingleton: ConsoleManagerSingleton: expected at least one value
+[2026-12-27 11:21:00.3978976] [PS] You can supply your own AOB in 'UE4SS_Signatures/ConsoleManager.lua'
+[2026-12-27 11:21:00.3979509] [PS] Failed to find GameEngineTick: UGameEngineTick: expected at least one value
+[2026-12-27 11:21:00.3979666] [PS] You can supply your own AOB in 'UE4SS_Signatures/GameEngineTick.lua'
+[2026-12-27 11:21:00.3979774] [PS] Scan failed
+
+[2026-12-27 11:21:00.3979886] PS Scan attempt 7 (Phase 2)
+[2026-12-27 11:21:00.3979989] [PS] Reading image
+[2026-12-27 11:21:00.3980191] [PS] Starting scan
+[2026-12-27 11:21:00.5732374] [PS] Scan finished in 175.1666ms
+[2026-12-27 11:21:00.5732984] [PS] Found EngineVersion: 4.25
+[2026-12-27 11:21:00.5733138] [PS] Found BuildConfiguration: Shipping
+[2026-12-27 11:21:00.5733296] [PS] Found Stats: Off
+[2026-12-27 11:21:00.5733472] [PS] Failed to find GUObjectArray: GUObjectArray: expected at least one value
+[2026-12-27 11:21:00.5733603] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectArray.lua'
+[2026-12-27 11:21:00.5733768] [PS] Failed to find GMalloc: GMalloc: GMallocString: expected at least one value
+[2026-12-27 11:21:00.5733884] [PS] You can supply your own AOB in 'UE4SS_Signatures/GMalloc.lua'
+[2026-12-27 11:21:00.5734024] [PS] Failed to find FName::ToString: FNameToString: expected at least one value
+[2026-12-27 11:21:00.5734165] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_ToString.lua'
+[2026-12-27 11:21:00.5734312] [PS] Failed to find FName::FName(wchar_t*): FNameCtorWchar: expected at least one value
+[2026-12-27 11:21:00.5734421] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_Constructor.lua'
+[2026-12-27 11:21:00.5734533] [PS] Failed to find StaticConstructObject_Internal: StaticConstructObjectInternal: expected at least one value
+[2026-12-27 11:21:00.5734675] [PS] You can supply your own AOB in 'UE4SS_Signatures/StaticConstructObject.lua'
+[2026-12-27 11:21:00.5734802] [PS] Failed to find FUObjectHashTables::Get(): FUObjectHashTablesGet: expected at least one value
+[2026-12-27 11:21:00.5734933] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectHashTables.lua'
+[2026-12-27 11:21:00.5735080] [PS] Failed to find GNatives: GNatives: expected at least one value
+[2026-12-27 11:21:00.5735228] [PS] You can supply your own AOB in 'UE4SS_Signatures/GNatives.lua'
+[2026-12-27 11:21:00.5735379] [PS] Failed to find ConsoleManagerSingleton: ConsoleManagerSingleton: expected at least one value
+[2026-12-27 11:21:00.5735526] [PS] You can supply your own AOB in 'UE4SS_Signatures/ConsoleManager.lua'
+[2026-12-27 11:21:00.5735674] [PS] Failed to find GameEngineTick: UGameEngineTick: expected at least one value
+[2026-12-27 11:21:00.5735817] [PS] You can supply your own AOB in 'UE4SS_Signatures/GameEngineTick.lua'
+[2026-12-27 11:21:00.5735967] [PS] Scan failed
+
+[2026-12-27 11:21:00.5736128] PS Scan attempt 8 (Phase 2)
+[2026-12-27 11:21:00.5736279] [PS] Reading image
+[2026-12-27 11:21:00.5736568] [PS] Starting scan
+[2026-12-27 11:21:00.6761796] [PS] Scan finished in 102.4964ms
+[2026-12-27 11:21:00.6762246] [PS] Found EngineVersion: 4.25
+[2026-12-27 11:21:00.6762374] [PS] Found BuildConfiguration: Shipping
+[2026-12-27 11:21:00.6762480] [PS] Found Stats: Off
+[2026-12-27 11:21:00.6762593] [PS] Failed to find GUObjectArray: GUObjectArray: expected at least one value
+[2026-12-27 11:21:00.6762698] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectArray.lua'
+[2026-12-27 11:21:00.6762807] [PS] Failed to find GMalloc: GMalloc: GMallocString: expected at least one value
+[2026-12-27 11:21:00.6762909] [PS] You can supply your own AOB in 'UE4SS_Signatures/GMalloc.lua'
+[2026-12-27 11:21:00.6763015] [PS] Failed to find FName::ToString: FNameToString: expected at least one value
+[2026-12-27 11:21:00.6763114] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_ToString.lua'
+[2026-12-27 11:21:00.6763218] [PS] Failed to find FName::FName(wchar_t*): FNameCtorWchar: expected at least one value
+[2026-12-27 11:21:00.6763320] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_Constructor.lua'
+[2026-12-27 11:21:00.6763425] [PS] Failed to find StaticConstructObject_Internal: StaticConstructObjectInternal: expected at least one value
+[2026-12-27 11:21:00.6763574] [PS] You can supply your own AOB in 'UE4SS_Signatures/StaticConstructObject.lua'
+[2026-12-27 11:21:00.6763705] [PS] Failed to find FUObjectHashTables::Get(): FUObjectHashTablesGet: expected at least one value
+[2026-12-27 11:21:00.6763807] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectHashTables.lua'
+[2026-12-27 11:21:00.6763911] [PS] Failed to find GNatives: GNatives: expected at least one value
+[2026-12-27 11:21:00.6764010] [PS] You can supply your own AOB in 'UE4SS_Signatures/GNatives.lua'
+[2026-12-27 11:21:00.6764113] [PS] Failed to find ConsoleManagerSingleton: ConsoleManagerSingleton: expected at least one value
+[2026-12-27 11:21:00.6764213] [PS] You can supply your own AOB in 'UE4SS_Signatures/ConsoleManager.lua'
+[2026-12-27 11:21:00.6764314] [PS] Failed to find GameEngineTick: UGameEngineTick: expected at least one value
+[2026-12-27 11:21:00.6764412] [PS] You can supply your own AOB in 'UE4SS_Signatures/GameEngineTick.lua'
+[2026-12-27 11:21:00.6764529] [PS] Scan failed
+
+[2026-12-27 11:21:00.6764738] PS Scan attempt 9 (Phase 2)
+[2026-12-27 11:21:00.6764843] [PS] Reading image
+[2026-12-27 11:21:00.6765031] [PS] Starting scan
+[2026-12-27 11:21:00.7699085] [PS] Scan finished in 93.3817ms
+[2026-12-27 11:21:00.7699549] [PS] Found EngineVersion: 4.25
+[2026-12-27 11:21:00.7699677] [PS] Found BuildConfiguration: Shipping
+[2026-12-27 11:21:00.7699783] [PS] Found Stats: Off
+[2026-12-27 11:21:00.7699896] [PS] Failed to find GUObjectArray: GUObjectArray: expected at least one value
+[2026-12-27 11:21:00.7699998] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectArray.lua'
+[2026-12-27 11:21:00.7700107] [PS] Failed to find GMalloc: GMalloc: GMallocString: expected at least one value
+[2026-12-27 11:21:00.7700207] [PS] You can supply your own AOB in 'UE4SS_Signatures/GMalloc.lua'
+[2026-12-27 11:21:00.7700312] [PS] Failed to find FName::ToString: FNameToString: expected at least one value
+[2026-12-27 11:21:00.7700413] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_ToString.lua'
+[2026-12-27 11:21:00.7700517] [PS] Failed to find FName::FName(wchar_t*): FNameCtorWchar: expected at least one value
+[2026-12-27 11:21:00.7700618] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_Constructor.lua'
+[2026-12-27 11:21:00.7700724] [PS] Failed to find StaticConstructObject_Internal: StaticConstructObjectInternal: expected at least one value
+[2026-12-27 11:21:00.7700825] [PS] You can supply your own AOB in 'UE4SS_Signatures/StaticConstructObject.lua'
+[2026-12-27 11:21:00.7700929] [PS] Failed to find FUObjectHashTables::Get(): FUObjectHashTablesGet: expected at least one value
+[2026-12-27 11:21:00.7701030] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectHashTables.lua'
+[2026-12-27 11:21:00.7701136] [PS] Failed to find GNatives: GNatives: expected at least one value
+[2026-12-27 11:21:00.7701235] [PS] You can supply your own AOB in 'UE4SS_Signatures/GNatives.lua'
+[2026-12-27 11:21:00.7701336] [PS] Failed to find ConsoleManagerSingleton: ConsoleManagerSingleton: expected at least one value
+[2026-12-27 11:21:00.7701435] [PS] You can supply your own AOB in 'UE4SS_Signatures/ConsoleManager.lua'
+[2026-12-27 11:21:00.7701537] [PS] Failed to find GameEngineTick: UGameEngineTick: expected at least one value
+[2026-12-27 11:21:00.7701635] [PS] You can supply your own AOB in 'UE4SS_Signatures/GameEngineTick.lua'
+[2026-12-27 11:21:00.7701739] [PS] Scan failed
+
+[2026-12-27 11:21:00.7701877] PS Scan attempt 10 (Phase 2)
+[2026-12-27 11:21:00.7701980] [PS] Reading image
+[2026-12-27 11:21:00.7702166] [PS] Starting scan
+[2026-12-27 11:21:00.8681491] [PS] Scan finished in 97.9034ms
+[2026-12-27 11:21:00.8681995] [PS] Found EngineVersion: 4.25
+[2026-12-27 11:21:00.8682177] [PS] Found BuildConfiguration: Shipping
+[2026-12-27 11:21:00.8682338] [PS] Found Stats: Off
+[2026-12-27 11:21:00.8682496] [PS] Failed to find GUObjectArray: GUObjectArray: expected at least one value
+[2026-12-27 11:21:00.8682649] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectArray.lua'
+[2026-12-27 11:21:00.8682849] [PS] Failed to find GMalloc: GMalloc: GMallocString: expected at least one value
+[2026-12-27 11:21:00.8683024] [PS] You can supply your own AOB in 'UE4SS_Signatures/GMalloc.lua'
+[2026-12-27 11:21:00.8683178] [PS] Failed to find FName::ToString: FNameToString: expected at least one value
+[2026-12-27 11:21:00.8683325] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_ToString.lua'
+[2026-12-27 11:21:00.8683479] [PS] Failed to find FName::FName(wchar_t*): FNameCtorWchar: expected at least one value
+[2026-12-27 11:21:00.8683630] [PS] You can supply your own AOB in 'UE4SS_Signatures/FName_Constructor.lua'
+[2026-12-27 11:21:00.8683788] [PS] Failed to find StaticConstructObject_Internal: StaticConstructObjectInternal: expected at least one value
+[2026-12-27 11:21:00.8683939] [PS] You can supply your own AOB in 'UE4SS_Signatures/StaticConstructObject.lua'
+[2026-12-27 11:21:00.8684092] [PS] Failed to find FUObjectHashTables::Get(): FUObjectHashTablesGet: expected at least one value
+[2026-12-27 11:21:00.8684244] [PS] You can supply your own AOB in 'UE4SS_Signatures/GUObjectHashTables.lua'
+[2026-12-27 11:21:00.8684396] [PS] Failed to find GNatives: GNatives: expected at least one value
+[2026-12-27 11:21:00.8684545] [PS] You can supply your own AOB in 'UE4SS_Signatures/GNatives.lua'
+[2026-12-27 11:21:00.8684698] [PS] Failed to find ConsoleManagerSingleton: ConsoleManagerSingleton: expected at least one value
+[2026-12-27 11:21:00.8684848] [PS] You can supply your own AOB in 'UE4SS_Signatures/ConsoleManager.lua'
+[2026-12-27 11:21:00.8685002] [PS] Failed to find GameEngineTick: UGameEngineTick: expected at least one value
+[2026-12-27 11:21:00.8685150] [PS] You can supply your own AOB in 'UE4SS_Signatures/GameEngineTick.lua'
+[2026-12-27 11:21:00.8685307] [PS] Scan failed
+
+[2026-12-27 11:21:00.8685470] PS Scan attempt 11 (Phase 2)
+[2026-12-27 11:21:00.8685626] [PS] Reading image
+[2026-12-27 11:21:00.8685894] [PS] Starting scan
+[2026-12-27 11:21:06.7941220] Unhooking FName constructor
+[2026-12-27 11:21:06.7997017] [RegisterHook] Registered native hook (5, 6) for Function /Script/Ghostrunner.PanelStatistics:UpdateTime
+[2026-12-27 11:21:06.8000697] [RegisterHook] Registered native hook (7, 8) for Function /Script/Ghostrunner.PanelStatistics:UpdateDeaths
+[2026-12-27 11:21:06.8065037] [RegisterHook] Registered script hook (9, 9) for Function /Game/Blueprints/UI/HUD/Summary/BP_PanelSummary.BP_PanelSummary_C:OnShowPanel
+[2026-12-27 11:21:06.8074539] [RegisterHook] Registered script hook (10, 10) for Function /Game/Blueprints/UI/HUD/Summary/BP_PanelSummary.BP_PanelSummary_C:OnHidePanel
+[2026-12-27 11:21:06.8093117] [RegisterHook] Registered script hook (11, 11) for Function /Game/Blueprints/UI/Overlay/Prompts/BP_PanelPrompts.BP_PanelPrompts_C:RefreshBP
+[2026-12-27 11:21:06.8198323] [Lua] [GhostrunnerUGC] [INFO] ModActor class not loaded yet; trying LoadAsset on the mod pak[2026-12-27 11:21:06.8250171] [Lua] [BPModLoaderMod] Executing 'PostBeginPlay' for mod 'ModActor_C /Game/Levels/MainMenu/MainMenu.MainMenu:PersistentLevel.ModActor_C_2147482253'
+[2026-12-27 11:21:06.8250684] [Lua] [BPModLoaderMod] Actor: ModActor_C /Game/Levels/MainMenu/MainMenu.MainMenu:PersistentLevel.ModActor_C_2147482253
+[2026-12-27 11:21:06.8250904] [Lua] [BPModLoaderMod] Executing 'PreBeginPlay' for mod 'GhostrunnerUGC', with path: 'ModActor_C /Game/Levels/MainMenu/MainMenu.MainMenu:PersistentLevel.ModActor_C_2147482253'
+[2026-12-27 11:21:07.8402273] [RegisterHook] Registered script hook (12, 12) for Function /Game/Mods/GhostrunnerUGC/ModActor.ModActor_C:LuaImportSceneAssets
+[2026-12-27 11:21:07.8432110] [RegisterHook] Registered script hook (13, 13) for Function /Game/Mods/GhostrunnerUGC/ModActor.ModActor_C:LuaGetSceneMetadata
+[2026-12-27 11:21:07.8458949] [RegisterHook] Registered script hook (14, 14) for Function /Game/Mods/GhostrunnerUGC/ModActor.ModActor_C:LuaListSceneJsonFiles
+[2026-12-27 11:21:07.8485796] [RegisterHook] Registered script hook (15, 15) for Function /Game/Mods/GhostrunnerUGC/ModActor.ModActor_C:LuaRestartUGCScene
+[2026-12-27 11:21:07.8537952] [RegisterHook] Registered script hook (16, 16) for Function /Game/Mods/GhostrunnerUGC/ModActor.ModActor_C:SetBossAI
+[2026-12-27 11:21:07.8538543] [Lua] [GhostrunnerUGC] [INFO] Hooks registered on /Game/Mods/GhostrunnerUGC/ModActor.ModActor_C[2026-12-27 11:21:09.7351674] [FCallbackGarbageCollector] Freed invalid callbacks!
+[2026-12-27 11:21:12.7355714] [FCallbackGarbageCollector] Freed invalid callbacks!
+[2026-12-27 11:21:17.7746850] [Lua] [GhostrunnerUGC] [INFO] Found 2 JSON files in Content/Paks/GhostrunnerUGC; added 2; array type=TArray length=2[2026-12-27 11:21:17.7779567] [Lua] [GhostrunnerUGC] [INFO] Metadata: ProjectName=双冲测试关卡 Author=LongKe Version=1[2026-12-27 11:21:17.7925478] [Lua] [GhostrunnerUGC] [INFO] Metadata: ProjectName=机器人的恐惧 Author=LongKe Version=1[2026-12-27 11:21:18.3837746] [Lua] [GhostrunnerUGC] [INFO] WBP_LoadButton selected: C:/LongKe/Software/Steam/steamapps/common/Ghostrunner/Ghostrunner/Content/Paks/GhostrunnerUGC/双冲测试关卡.json[2026-12-27 11:21:18.9004463] [Lua] [GhostrunnerUGC] [INFO] Opening map with the campaign character: /Game/Mods/GhostrunnerUGC/Map_UGC[2026-12-27 11:21:18.9984853] [Lua] [BPModLoaderMod] Loading mod: GhostrunnerUGC
+[2026-12-27 11:21:19.0003461] [Lua] [BPModLoaderMod] Executing 'PostBeginPlay' for mod 'ModActor_C /Game/Mods/GhostrunnerUGC/Map_UGC.Map_UGC:PersistentLevel.ModActor_C_2147482106'
+[2026-12-27 11:21:19.0004103] [Lua] [BPModLoaderMod] Actor: ModActor_C /Game/Mods/GhostrunnerUGC/Map_UGC.Map_UGC:PersistentLevel.ModActor_C_2147482106
+[2026-12-27 11:21:19.0004434] [Lua] [BPModLoaderMod] Executing 'PreBeginPlay' for mod 'GhostrunnerUGC', with path: 'ModActor_C /Game/Mods/GhostrunnerUGC/Map_UGC.Map_UGC:PersistentLevel.ModActor_C_2147482106'
+[2026-12-27 11:21:19.4096153] [Lua] [GhostrunnerUGC] [INFO] Map_UGC loaded. Starting import[2026-12-27 11:21:19.9572099] Asset loaded
+[2026-12-27 11:21:19.9646224] [Lua] [GhostrunnerUGC] [INFO] Imported 16 actors from C:/LongKe/Software/Steam/steamapps/common/Ghostrunner/Ghostrunner/Content/Paks/GhostrunnerUGC/双冲测试关卡.json[2026-12-27 11:21:19.9652329] [Lua] [GhostrunnerUGC] [INFO] Player moved to map PlayerStart[2026-12-27 11:21:20.0323611] [Lua] [GhostrunnerUGC] [INFO] Ghostrunner level manager initialized in Map_UGC[2026-12-27 11:21:20.0515208] [Lua] [GhostrunnerUGC] [INFO] UGC level timer started after scene import[2026-12-27 11:21:28.4689638] [Lua] [GhostrunnerUGC] [INFO] UGC restart event received[2026-12-27 11:21:28.9778597] [Lua] [GhostrunnerUGC] [INFO] Replaying UGC map: C:/LongKe/Software/Steam/steamapps/common/Ghostrunner/Ghostrunner/Content/Paks/GhostrunnerUGC/双冲测试关卡.json[2026-12-27 11:21:28.9779244] [Lua] [GhostrunnerUGC] [INFO] Opening map with the campaign character: /Game/Mods/GhostrunnerUGC/Map_UGC[2026-12-27 11:21:29.0780503] [Lua] [BPModLoaderMod] Loading mod: GhostrunnerUGC
+[2026-12-27 11:21:29.0849786] [Lua] [BPModLoaderMod] Executing 'PostBeginPlay' for mod 'ModActor_C /Game/Mods/GhostrunnerUGC/Map_UGC.Map_UGC:PersistentLevel.ModActor_C_2147481310'
+[2026-12-27 11:21:29.0850292] [Lua] [BPModLoaderMod] Actor: ModActor_C /Game/Mods/GhostrunnerUGC/Map_UGC.Map_UGC:PersistentLevel.ModActor_C_2147481310
+[2026-12-27 11:21:29.0850522] [Lua] [BPModLoaderMod] Executing 'PreBeginPlay' for mod 'GhostrunnerUGC', with path: 'ModActor_C /Game/Mods/GhostrunnerUGC/Map_UGC.Map_UGC:PersistentLevel.ModActor_C_2147481310'
+[2026-12-27 11:21:29.4875294] [Lua] [GhostrunnerUGC] [INFO] Map_UGC loaded. Starting import[2026-12-27 11:21:30.0259931] Asset loaded
+[2026-12-27 11:21:30.0336271] [Lua] [GhostrunnerUGC] [INFO] Imported 16 actors from C:/LongKe/Software/Steam/steamapps/common/Ghostrunner/Ghostrunner/Content/Paks/GhostrunnerUGC/双冲测试关卡.json[2026-12-27 11:21:30.0344847] [Lua] [GhostrunnerUGC] [INFO] Player moved to map PlayerStart[2026-12-27 11:21:30.0996213] [Lua] [GhostrunnerUGC] [INFO] Ghostrunner level manager initialized in Map_UGC[2026-12-27 11:21:30.1112382] [Lua] [GhostrunnerUGC] [INFO] UGC level timer started after scene import[2026-12-27 11:21:33.0968510] [Lua] [BPModLoaderMod] Loading mod: GhostrunnerUGC
+[2026-12-27 11:21:33.1093505] [Lua] [BPModLoaderMod] Executing 'PostBeginPlay' for mod 'ModActor_C /Game/Levels/MainMenu/MainMenu.MainMenu:PersistentLevel.ModActor_C_2147480554'
+[2026-12-27 11:21:33.1094115] [Lua] [BPModLoaderMod] Actor: ModActor_C /Game/Levels/MainMenu/MainMenu.MainMenu:PersistentLevel.ModActor_C_2147480554
+[2026-12-27 11:21:33.1094342] [Lua] [BPModLoaderMod] Executing 'PreBeginPlay' for mod 'GhostrunnerUGC', with path: 'ModActor_C /Game/Levels/MainMenu/MainMenu.MainMenu:PersistentLevel.ModActor_C_2147480554'
+[2026-12-27 11:21:33.1354426] [Lua] [GhostrunnerUGC] [INFO] Found 2 JSON files in Content/Paks/GhostrunnerUGC; added 2; array type=TArray length=2[2026-12-27 11:21:33.6389952] [Lua] [GhostrunnerUGC] [INFO] Metadata: ProjectName=双冲测试关卡 Author=LongKe Version=1[2026-12-27 11:21:33.6569466] [Lua] [GhostrunnerUGC] [INFO] Metadata: ProjectName=机器人的恐惧 Author=LongKe Version=1[2026-12-27 11:21:34.0748199] [Lua] [GhostrunnerUGC] [INFO] Found 2 JSON files in Content/Paks/GhostrunnerUGC; added 2; array type=TArray length=2[2026-12-27 11:21:34.0783564] [Lua] [GhostrunnerUGC] [INFO] Metadata: ProjectName=双冲测试关卡 Author=LongKe Version=1[2026-12-27 11:21:34.0925019] [Lua] [GhostrunnerUGC] [INFO] Metadata: ProjectName=机器人的恐惧 Author=LongKe Version=1[2026-12-27 11:21:37.1573381] Event loop end

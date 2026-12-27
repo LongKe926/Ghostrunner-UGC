@@ -1,0 +1,644 @@
+{
+	"formatVersion": 1,
+	"projectName": "DefalutTest",
+	"author": "LongKe",
+	"version": "1",
+	"assets": [
+		{
+			"assetPath": "/Game/ArtificialIntelligence/Characters/BP_EnemyDrone.BP_EnemyDrone_C",
+			"assetName": "BP_EnemyDrone",
+			"assetType": "BlueprintClass",
+			"transforms": [
+				{
+					"location": {
+						"x": -4349.58935546875,
+						"y": 789.66619873046875,
+						"z": 419.11837768554688
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/ArtificialIntelligence/Characters/BP_EnemyMeleeSword.BP_EnemyMeleeSword_C",
+			"assetName": "BP_EnemyMeleeSword",
+			"assetType": "BlueprintClass",
+			"transforms": [
+				{
+					"location": {
+						"x": -7711.10009765625,
+						"y": -460.91397094726562,
+						"z": 205.78636169433594
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": -89.999992370605469,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/ArtificialIntelligence/Characters/BP_EnemyShooterPistol.BP_EnemyShooterPistol_C",
+			"assetName": "BP_EnemyShooterPistol",
+			"assetType": "BlueprintClass",
+			"transforms": [
+				{
+					"location": {
+						"x": -7915.88916015625,
+						"y": 790.25958251953125,
+						"z": 205.800048828125
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": -89.999992370605469,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/Blueprints/LD_Blueprints/BP_RiftTrigger_SuperJump.BP_RiftTrigger_SuperJump_C",
+			"assetName": "BP_RiftTrigger_SuperJump",
+			"assetType": "BlueprintClass",
+			"transforms": [
+				{
+					"location": {
+						"x": -3594.600830078125,
+						"y": -54.211856842041016,
+						"z": 85.118125915527344
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {
+						"JumpMultipler": 1000,
+						"JumpForwardMultipler": 3,
+						"JumpGravity": 1000,
+						"TimeToActivateRift": 50
+					}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/Blueprints/LD_Blueprints/BP_Spinning_Fan.BP_Spinning_Fan_C",
+			"assetName": "BP_Spinning_Fan",
+			"assetType": "BlueprintClass",
+			"transforms": [
+				{
+					"location": {
+						"x": -3397.78515625,
+						"y": 1334.494873046875,
+						"z": 269.9124755859375
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": -89.999992370605469,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {
+						"Speed": 1
+					}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/Blueprints/LD_Blueprints/BP_Spinning_Fan2.BP_Spinning_Fan2_C",
+			"assetName": "BP_Spinning_Fan2",
+			"assetType": "BlueprintClass",
+			"transforms": [
+				{
+					"location": {
+						"x": -3357.550048828125,
+						"y": -1482.38330078125,
+						"z": 237.28059387207031
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {
+						"Speed": 999
+					}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/Blueprints/LD_Blueprints/Laser.Laser_C",
+			"assetName": "Laser",
+			"assetType": "BlueprintClass",
+			"transforms": [
+				{
+					"location": {
+						"x": -385.04010009765625,
+						"y": 1081.5430908203125,
+						"z": -145.25735473632812
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 5,
+						"y": 5,
+						"z": 5
+					},
+					"floatProperties": {}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/Blueprints/LD_Blueprints/LaunchPad_VR.LaunchPad_VR_C",
+			"assetName": "LaunchPad_VR",
+			"assetType": "BlueprintClass",
+			"transforms": [
+				{
+					"location": {
+						"x": -2571.392578125,
+						"y": -312.2047119140625,
+						"z": 46.850387573242188
+					},
+					"rotation": {
+						"pitch": 90,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {
+						"Launch Velocity": 4000
+					}
+				},
+				{
+					"location": {
+						"x": -2579.951904296875,
+						"y": 490.92611694335938,
+						"z": 46
+					},
+					"rotation": {
+						"pitch": 90,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {
+						"Launch Velocity": 20000
+					}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/Blueprints/LD_Blueprints/Rifts/BP_RiftTrigger_Shuriken.BP_RiftTrigger_Shuriken_C",
+			"assetName": "BP_RiftTrigger_Shuriken",
+			"assetType": "BlueprintClass",
+			"transforms": [
+				{
+					"location": {
+						"x": -3591.714111328125,
+						"y": 197.6658935546875,
+						"z": 80.611412048339844
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {
+						"TimeToActivateRift": 10
+					}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/Blueprints/LD_Blueprints/Strong_spinning_fan_up.Strong_spinning_fan_up_C",
+			"assetName": "Strong_spinning_fan_up",
+			"assetType": "BlueprintClass",
+			"transforms": [
+				{
+					"location": {
+						"x": -1875.7294921875,
+						"y": 878.3837890625,
+						"z": -80.970947265625
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {
+						"force": 400000,
+						"min_force": 5000,
+						"Time Fan Off": 1,
+						"TimeFan On": 10000000000,
+						"Max Player Velocity": 5000,
+						"FanHeight": 3940
+					}
+				},
+				{
+					"location": {
+						"x": -1875,
+						"y": -707.02850341796875,
+						"z": -80
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {
+						"force": 400000,
+						"min_force": 5000,
+						"Time Fan Off": 1,
+						"TimeFan On": 1000000000,
+						"Max Player Velocity": 5000,
+						"FanHeight": 3940
+					}
+				},
+				{
+					"location": {
+						"x": -809.22100830078125,
+						"y": -687.53289794921875,
+						"z": -77.763282775878906
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {
+						"force": 400000,
+						"min_force": 400000,
+						"Time Fan Off": 1,
+						"TimeFan On": 999999,
+						"Max Player Velocity": 400000,
+						"FanHeight": 81289.5859375
+					}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/Blueprints/Skills/Grapling_Point.Grapling_Point_C",
+			"assetName": "Grapling_Point",
+			"assetType": "BlueprintClass",
+			"transforms": [
+				{
+					"location": {
+						"x": -6966.25439453125,
+						"y": 19.706003189086914,
+						"z": 1231.9949951171875
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {
+						"Max Grapling Distance Inactive": 6919.1005859375,
+						"Max Grapling Distance Hide": 1101.0745849609375
+					}
+				},
+				{
+					"location": {
+						"x": 2174.3017578125,
+						"y": 94.621818542480469,
+						"z": 80
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {
+						"Max Grapling Distance Inactive": 1124.203369140625,
+						"Max Grapling Distance Hide": 3085.678955078125
+					}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/UserGeneratedContent/CustomAsset/Blueprint/BP_PlayerStart.BP_PlayerStart_C",
+			"assetName": "BP_PlayerStart",
+			"assetType": "BlueprintClass",
+			"transforms": [
+				{
+					"location": {
+						"x": 1351.3319091796875,
+						"y": 64.461898803710938,
+						"z": 277.49539184570312
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": -179.99995422363281,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/Visual/Props/Metal_Walls/sm_container_wall_01.sm_container_wall_01",
+			"assetName": "sm_container_wall_01",
+			"assetType": "StaticMesh",
+			"transforms": [
+				{
+					"location": {
+						"x": -7768.7431640625,
+						"y": -152.73773193359375,
+						"z": 80
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 89.999954223632812,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/Visual/Props/Metal_Walls/sm_light_wall_02.sm_light_wall_02",
+			"assetName": "sm_light_wall_02",
+			"assetType": "StaticMesh",
+			"transforms": [
+				{
+					"location": {
+						"x": 1617.4937744140625,
+						"y": 309.47637939453125,
+						"z": 2.8464357852935791
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": -89.999992370605469,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/Visual/Props/Metal_Walls/sm_light_wall_04.sm_light_wall_04",
+			"assetName": "sm_light_wall_04",
+			"assetType": "StaticMesh",
+			"transforms": [
+				{
+					"location": {
+						"x": 1546.636962890625,
+						"y": -161.90437316894531,
+						"z": 104.13296508789062
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/Visual/Props/Metal_Walls/sm_metal_wall_03_4_2m_01.sm_metal_wall_03_4_2m_01",
+			"assetName": "sm_metal_wall_03_4_2m_01",
+			"assetType": "StaticMesh",
+			"transforms": [
+				{
+					"location": {
+						"x": -5885.57177734375,
+						"y": -436.86880493164062,
+						"z": -104.96137237548828
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": -89.999992370605469,
+						"roll": 0
+					},
+					"scale": {
+						"x": 20.41883659362793,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/Visual/Props/Modular_ground/SM_Modular_Walkway_b3.SM_Modular_Walkway_b3",
+			"assetName": "SM_Modular_Walkway_b3",
+			"assetType": "StaticMesh",
+			"transforms": [
+				{
+					"location": {
+						"x": 1611.2696533203125,
+						"y": 80,
+						"z": 10
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {}
+				},
+				{
+					"location": {
+						"x": 26.322055816650391,
+						"y": 80,
+						"z": 10
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {}
+				},
+				{
+					"location": {
+						"x": -1553.842529296875,
+						"y": 80,
+						"z": 10
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {}
+				},
+				{
+					"location": {
+						"x": -3141.913818359375,
+						"y": 80,
+						"z": 10
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {}
+				},
+				{
+					"location": {
+						"x": -4716.01220703125,
+						"y": 80,
+						"z": 10
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {}
+				}
+			]
+		},
+		{
+			"assetPath": "/Game/Visual/Props/Scaffolding/SM_Scaffolding_03.SM_Scaffolding_03",
+			"assetName": "SM_Scaffolding_03",
+			"assetType": "StaticMesh",
+			"transforms": [
+				{
+					"location": {
+						"x": -7937.953125,
+						"y": 779.6649169921875,
+						"z": -309.96096801757812
+					},
+					"rotation": {
+						"pitch": 0,
+						"yaw": 0,
+						"roll": 0
+					},
+					"scale": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"floatProperties": {}
+				}
+			]
+		}
+	]
+}
