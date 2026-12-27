@@ -6,7 +6,7 @@ for /f %%A in ('echo prompt $E ^| cmd') do set "ESC=%%A"
 set "LatestVersion="
 set CurrentVersion=v1.2.3
 set "GithubVersionURL=https://raw.githubusercontent.com/LongKe926/Ghostrunner-UGC/refs/heads/main/OnlineSupport/UGC_Mod_Version"
-set "GiteeVersionURL=https://gitee.com/longke926/Ghostrunner-UGC/raw/master/OnlineSupport/UGC_Mod_Version"
+set "GiteeVersionURL=https://raw.giteeusercontent.com/longke926/Ghostrunner-UGC/raw/main/OnlineSupport/UGC_Mod_Version"
 
 for /f "usebackq delims=" %%L in (`curl -fsSL --connect-timeout 5 --max-time 10 "%GithubVersionURL%"`)do (
     set "LatestVersion=%%L"

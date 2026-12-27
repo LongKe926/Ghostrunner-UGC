@@ -4,7 +4,7 @@ UGC 全称 “User-Generated Content” ，即 “用户生成内容” ，指�
 
 ## 如何使用/安装？
 ### Mod 安装
-1. 下载并解压 “GhostrunnerUGC_v1.0.zip”
+1. 下载并解压 “GhostrunnerUGC_v1.2.3.zip”
 2. 运行 `Install.cmd`
 
 ---

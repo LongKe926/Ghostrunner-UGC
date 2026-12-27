@@ -8,7 +8,7 @@ UGC stands for **user-generated content**. Ghostrunner UGC gives players the too
 
 ### Install the mod
 
-1. Download and extract `GhostrunnerUGC_v1.0.zip`
+1. Download and extract `GhostrunnerUGC_v1.2.3.zip`
 2. Start `Install.cmd`
 
 ### Install custom levels
@@ -17,7 +17,7 @@ UGC stands for **user-generated content**. Ghostrunner UGC gives players the too
 2. Place the downloaded `.json` file in `<game root>\Ghostrunner\Content\Paks\GhostrunnerUGC\`
 3. Restart the game, select **UGC** from the main menu, and choose the level you installed
 
-**Use filenames without Chinese characters for UGC level files.**
+**Use filenames without Chinese characters for UGC level files**
 
 ## Level editor tips
 
